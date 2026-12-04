@@ -9,7 +9,7 @@ redirect_from:
 <h1><strong>Welcome</strong></h1>
 
 I’m a Postdoctoral Research Fellow at the **University of the Western Cape**, Cape Town, South Africa.
-My work explores **late-time cosmology, dark energy, and the applications of machine learning in cosmology**.
+I test models of dark energy and gravity using observations of cosmic expansion and large-scale structure. My work combines inference from DESI baryon acoustic oscillations and Type Ia supernovae with modelling and forecasts for galaxy clustering and 21 cm intensity mapping. I also work on weak lensing, inflation, and statistical methods for cosmology.
 
 ---
 
@@ -32,6 +32,8 @@ My work explores **late-time cosmology, dark energy, and the applications of mac
 ---
 
 ## Recent Updates
+- December 2026: [SARAO plenary on early and late dark energy](/talks/2026-12-01-sarao-unifying-early-and-late-dark-energy).
+- Recent work on [a self-consistent interacting dark sector model](https://arxiv.org/abs/2612.02202) and [a single scalar field for early and late dark energy](https://arxiv.org/abs/2611.26230).
 - My article ‘Minimal model-dependent constraints on cosmological nuisance parameters and cosmic curvature from combinations of cosmological data’ (Int. J. Mod. Phys. D 32 (2023) 11, 2350079) has been selected as an Editor’s Pick.
 - Developing model-agnostic methods to test dark energy evolution using DESI, SNe, and CMB data. 
 

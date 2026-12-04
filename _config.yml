@@ -80,10 +80,14 @@ author:
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
-  books:
-    title: 'Books'
   manuscripts:
-    title: 'Journal Articles'    
+    title: 'Journal Articles (Published)'
+  accepted:
+    title: 'Journal Articles (Accepted)'
+  preprints:
+    title: 'Preprints'
+  books:
+    title: 'Books and Chapters'
   conferences:
     title: 'Conference Papers'
 

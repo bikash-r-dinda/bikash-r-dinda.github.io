@@ -2,12 +2,9 @@
   "basics": {
     "name": "Bikash Ranjan Dinda",
     "email": "bikashd18@gmail.com",
-    "phone": "+91 9971817759 / +27 083 551 4640",
     "website": "https://bikash-r-dinda.github.io",
-    "summary": "Postdoctoral Researcher at University of the Western Cape. Research interests: Late-Time Cosmology, Dark Energy, Machine Learning, 21 cm Cosmology, Large-Scale Structure Formation, Weak Lensing, Inflation.",
+    "summary": "I test models of dark energy and gravity using observations of cosmic expansion and large-scale structure. My work combines inference from DESI baryon acoustic oscillations and Type Ia supernovae with modelling and forecasts for galaxy clustering and 21 cm intensity mapping. I also work on weak lensing, inflation, and statistical methods for cosmology.",
     "location": {
-      "address": "Unit 5, Paul House, 17 Wilkinson Street, 17B Dean Street, Newlands",
-      "postalCode": "7700",
       "city": "Cape Town",
       "countryCode": "ZA",
       "region": "Western Cape"
@@ -73,7 +70,6 @@
       "studyType": "Ph.D.",
       "startDate": "2012",
       "endDate": "2019",
-      "gpa": null,
       "courses": []
     },
     {
@@ -82,7 +78,6 @@
       "studyType": "M.Sc.",
       "startDate": "2010",
       "endDate": "2012",
-      "gpa": null,
       "courses": []
     },
     {
@@ -91,20 +86,45 @@
       "studyType": "B.Sc.",
       "startDate": "2006",
       "endDate": "2010",
-      "gpa": null,
       "courses": []
     }
   ],
   "skills": [
     {
       "name": "Programming",
-      "level": "Advanced",
-      "keywords": ["Python", "Fortran (basic)", "C (basic)"]
+      "keywords": [
+        "Python",
+        "Fortran (basic)",
+        "C (basic)"
+      ]
     },
     {
-      "name": "Cosmological Tools",
-      "level": "Advanced",
-      "keywords": ["CAMB", "CLASS", "Cobaya", "emcee", "PyMultiNest", "PyTorch", "scikit-learn", "GPy", "Astropy", "HMcode", "Cosmic Emulator", "CosmicPy", "iCosmo"]
+      "name": "Cosmology",
+      "keywords": [
+        "CAMB",
+        "CLASS",
+        "Astropy",
+        "HMcode",
+        "Cosmic Emulator",
+        "CosmicPy",
+        "iCosmo"
+      ]
+    },
+    {
+      "name": "Bayesian inference",
+      "keywords": [
+        "Cobaya",
+        "emcee",
+        "PyMultiNest"
+      ]
+    },
+    {
+      "name": "Machine learning",
+      "keywords": [
+        "PyTorch",
+        "scikit-learn",
+        "GPy"
+      ]
     }
   ],
   "languages": [
@@ -124,102 +144,489 @@
   "interests": [
     {
       "name": "Cosmology",
-      "keywords": ["Dark Energy", "Large-Scale Structure", "Weak Lensing", "Inflation", "21 cm Cosmology"]
+      "keywords": [
+        "Dark Energy",
+        "Large-Scale Structure",
+        "Weak Lensing",
+        "Inflation",
+        "21 cm Cosmology"
+      ]
     },
     {
       "name": "Machine Learning",
-      "keywords": ["Gaussian Process Regression", "Artificial Neural Networks", "Bayesian Inference"]
-    }
-  ],
-  "references": [
-    {
-      "name": "Prof. Anjan Ananda Sen",
-      "reference": "Centre for Theoretical Physics, Jamia Millia Islamia, New Delhi, India"
-    },
-    {
-      "name": "Prof. Roy Maartens",
-      "reference": "Department of Physics & Astronomy, University of the Western Cape, South Africa"
-    },
-    {
-      "name": "Prof. Narayan Banerjee",
-      "reference": "Department of Physical Sciences, IISER Kolkata, India"
-    },
-    {
-      "name": "Prof. Marc Kamionkowski",
-      "reference": "Johns Hopkins University, USA"
-    },
-    {
-      "name": "Prof. Tirthankar Roy Choudhury",
-      "reference": "NCRA-TIFR, Pune, India"
+      "keywords": [
+        "Gaussian Process Regression",
+        "Artificial Neural Networks",
+        "Bayesian Inference"
+      ]
     }
   ],
   "publications": [
     {
-      "name": "Physical vs phantom dark energy after DESI: thawing quintessence in a curved background",
-      "publisher": "MNRAS Letters",
-      "releaseDate": "2025-06-01",
-      "website": "https://doi.org/10.1093/mnrasl/slaf063",
-      "summary": "Thawing quintessence models in curved universes compared with DESI data."
+      "name": "A self-consistent interacting dark sector model",
+      "publisher": "arXiv preprint",
+      "releaseDate": "2026-12-01",
+      "website": "https://arxiv.org/abs/2612.02202",
+      "summary": "A covariant interacting quintessence–dark matter model tested against expansion and growth data."
     },
     {
-      "name": "Cosmic curvature on large-scale structures with homogeneous dark energy",
-      "publisher": "Phys. Rev. D",
-      "releaseDate": "2025-05-01",
-      "website": "https://doi.org/10.1103/jbkz-91yq",
-      "summary": "Constraints on cosmic curvature from LSS with homogeneous dark energy."
+      "name": "Two powers, one scalar field: unified early and late dark energy",
+      "publisher": "arXiv preprint",
+      "releaseDate": "2026-11-20",
+      "website": "https://arxiv.org/abs/2611.26230",
+      "summary": "An investigation of whether a canonical scalar field with a double-power potential can account for early and late dark energy."
     },
     {
-      "name": "Model-agnostic assessment of dark energy after DESI DR1 BAO",
+      "name": "Beyond ΛCDM with the SKA Observatory – II: Unveiling the Secrets of the Early Universe",
+      "publisher": "Books and Chapters",
+      "releaseDate": "2026-07-09",
+      "website": "https://arxiv.org/abs/2607.08593",
+      "summary": "A SKA Observatory collaboration contribution on early-Universe science."
+    },
+    {
+      "name": "Impact of lensing magnification on the power spectrum turnover",
+      "publisher": "Accepted for publication",
+      "releaseDate": "2026-06-17",
+      "website": "https://arxiv.org/abs/2606.18908",
+      "summary": "Accepted for publication. Forecasts of the bias that lensing magnification can induce in turnover measurements from high-redshift galaxy redshift surveys."
+    },
+    {
+      "name": "Calibration-independent consistency test of BAO and SNIa data: update",
       "publisher": "JCAP",
-      "releaseDate": "2025-01-01",
-      "website": "https://doi.org/10.1088/1475-7516/2025/01/120",
-      "summary": "Non-parametric assessment of dark energy using DESI BAO."
+      "releaseDate": "2026-05-15",
+      "website": "https://doi.org/10.1088/1475-7516/2026/05/015",
+      "summary": ""
+    },
+    {
+      "name": "No evidence for phantom crossing: local goodness-of-fit improvements do not persist under global Bayesian model comparison",
+      "publisher": "arXiv preprint",
+      "releaseDate": "2026-05-13",
+      "website": "https://arxiv.org/abs/2605.13546",
+      "summary": "A Bayesian comparison of ΛCDM, the CPL parametrization, and thawing quintessence across different cosmological data combinations."
+    },
+    {
+      "name": "Turnover detection using the power spectrum and bispectrum",
+      "publisher": "JCAP",
+      "releaseDate": "2026-04-01",
+      "website": "https://doi.org/10.1088/1475-7516/2026/04/021",
+      "summary": ""
+    },
+    {
+      "name": "Phantom crossing or dark interaction?",
+      "publisher": "JCAP",
+      "releaseDate": "2026-01-01",
+      "website": "https://doi.org/10.1088/1475-7516/2026/01/062",
+      "summary": ""
+    },
+    {
+      "name": "Calibration-independent consistency test of DESI DR2 BAO and SNIa",
+      "publisher": "JCAP",
+      "releaseDate": "2025-12-01",
+      "website": "https://doi.org/10.1088/1475-7516/2025/12/025",
+      "summary": ""
     },
     {
       "name": "Improved null tests of ΛCDM and FLRW in light of DESI DR2",
-      "publisher": "JCAP",
+      "publisher": "",
       "releaseDate": "2025-08-01",
       "website": "https://doi.org/10.1088/1475-7516/2025/08/018",
-      "summary": "New consistency tests of ΛCDM using DESI DR2."
+      "summary": ""
+    },
+    {
+      "name": "Physical vs phantom dark energy after DESI: thawing quintessence in a curved background",
+      "publisher": "",
+      "releaseDate": "2025-06-01",
+      "website": "https://doi.org/10.1093/mnrasl/slaf063",
+      "summary": ""
+    },
+    {
+      "name": "Cosmic curvature on large-scale structures with homogeneous dark energy",
+      "publisher": "",
+      "releaseDate": "2025-05-01",
+      "website": "https://doi.org/10.1103/jbkz-91yq",
+      "summary": ""
+    },
+    {
+      "name": "Model-agnostic assessment of dark energy after DESI DR1 BAO",
+      "publisher": "",
+      "releaseDate": "2025-01-01",
+      "website": "https://doi.org/10.1088/1475-7516/2025/01/120",
+      "summary": ""
+    },
+    {
+      "name": "A new diagnostic for the null test of dynamical dark energy in light of DESI 2024 and other BAO data",
+      "publisher": "",
+      "releaseDate": "2024-09-01",
+      "website": "https://doi.org/10.1088/1475-7516/2024/09/062",
+      "summary": ""
+    },
+    {
+      "name": "A comprehensive data-driven odyssey to explore the equation of state of dark energy",
+      "publisher": "",
+      "releaseDate": "2024-07-01",
+      "website": "https://doi.org/10.1140/epjc/s10052-024-13064-2",
+      "summary": ""
+    },
+    {
+      "name": "Analytical Gaussian Process Cosmography: Unveiling Insights into Matter-Energy Density Parameter at Present",
+      "publisher": "",
+      "releaseDate": "2024-05-01",
+      "website": "https://doi.org/10.1140/epjc/s10052-024-12774-x",
+      "summary": ""
+    },
+    {
+      "name": "Constraints on the speed of sound in the k-essence model of dark energy",
+      "publisher": "",
+      "releaseDate": "2024-02-01",
+      "website": "https://doi.org/10.1140/epjc/s10052-024-12547-6",
+      "summary": ""
+    },
+    {
+      "name": "Minimal model-dependent constraints on cosmological nuisance parameters and cosmic curvature from combinations of cosmological data",
+      "publisher": "",
+      "releaseDate": "2023-11-01",
+      "website": "https://doi.org/10.1142/S0218271823500797",
+      "summary": ""
+    },
+    {
+      "name": "Post-reionization 21-cm power spectrum for bimetric gravity and its detectability with SKA1-mid telescope",
+      "publisher": "",
+      "releaseDate": "2023-06-01",
+      "website": "https://doi.org/10.1007/s12036-023-09980-6",
+      "summary": ""
+    },
+    {
+      "name": "21-cm power spectrum in interacting cubic Galileon model",
+      "publisher": "",
+      "releaseDate": "2023-06-01",
+      "website": "https://doi.org/10.1007/s12036-023-09976-2",
+      "summary": ""
+    },
+    {
+      "name": "Model independent bounds on type Ia supernova absolute peak magnitude",
+      "publisher": "",
+      "releaseDate": "2023-03-01",
+      "website": "https://doi.org/10.1103/PhysRevD.107.063513",
+      "summary": ""
+    },
+    {
+      "name": "Cosmic expansion parametrization: Implication for curvature and H0 tension",
+      "publisher": "",
+      "releaseDate": "2022-03-01",
+      "website": "https://doi.org/10.1103/PhysRevD.105.063524",
+      "summary": ""
+    },
+    {
+      "name": "Probing compensated isocurvature with the 21-cm signal during cosmic dawn",
+      "publisher": "",
+      "releaseDate": "2021-09-01",
+      "website": "https://doi.org/10.1103/PhysRevD.104.063536",
+      "summary": ""
+    },
+    {
+      "name": "Study of cubic Galileon gravity using N-body simulations",
+      "publisher": "",
+      "releaseDate": "2020-08-01",
+      "website": "https://doi.org/10.1103/PhysRevD.102.043510",
+      "summary": ""
+    },
+    {
+      "name": "Model independent parametrization of the late time cosmic acceleration: Constraints on the parameters from recent observations",
+      "publisher": "",
+      "releaseDate": "2019-08-01",
+      "website": "https://doi.org/10.1103/PhysRevD.100.043528",
+      "summary": ""
+    },
+    {
+      "name": "Nonlinear power spectrum in clustering and smooth dark energy models beyond the BAO scale",
+      "publisher": "",
+      "releaseDate": "2019-06-01",
+      "website": "https://doi.org/10.1007/s12036-019-9584-3",
+      "summary": ""
+    },
+    {
+      "name": "Weak lensing probe of cubic Galileon model",
+      "publisher": "",
+      "releaseDate": "2018-06-01",
+      "website": "https://doi.org/10.1088/1475-7516/2018/06/017",
+      "summary": ""
+    },
+    {
+      "name": "Imprint of thawing scalar fields on the large scale galaxy overdensity",
+      "publisher": "",
+      "releaseDate": "2018-04-01",
+      "website": "https://doi.org/10.1103/PhysRevD.97.083506",
+      "summary": ""
+    },
+    {
+      "name": "Bayesian evidences for dark energy models in light of current observational data",
+      "publisher": "",
+      "releaseDate": "2018-02-01",
+      "website": "https://doi.org/10.1103/PhysRevD.97.043524",
+      "summary": ""
+    },
+    {
+      "name": "Observed galaxy power spectrum in cubic Galileon model",
+      "publisher": "",
+      "releaseDate": "2018-01-01",
+      "website": "https://doi.org/10.1088/1475-7516/2018/01/045",
+      "summary": ""
+    },
+    {
+      "name": "Probing dark energy using convergence power spectrum and bi-spectrum",
+      "publisher": "",
+      "releaseDate": "2017-09-01",
+      "website": "https://doi.org/10.1088/1475-7516/2017/09/035",
+      "summary": ""
+    },
+    {
+      "name": "Inflationary generalized Chaplygin gas and dark energy in light of the Planck and BICEP2 experiments",
+      "publisher": "",
+      "releaseDate": "2014-10-01",
+      "website": "https://doi.org/10.1103/PhysRevD.90.083515",
+      "summary": ""
     }
   ],
   "presentations": [
+    {
+      "name": "Unifying early and late dark energy with quintessence and its implications for the Hubble tension",
+      "event": "SARAO Postgraduate and Postdoctoral Research Conference",
+      "date": "2026-12-01",
+      "location": "Cape Town, South Africa",
+      "description": "Plenary talk"
+    },
+    {
+      "name": "Dark Energy after DESI",
+      "event": "Cosmology and Gravity Journal Club, Department of Mathematics and Applied Mathematics, University of Cape Town",
+      "date": "2026-10-16",
+      "location": "Cape Town, South Africa",
+      "description": "Invited talk"
+    },
+    {
+      "name": "Two powers, one scalar field: Unified early and late dark energy",
+      "event": "RM Seminar, University of the Western Cape",
+      "date": "2026-09-09",
+      "location": "Cape Town, South Africa",
+      "description": "Seminar"
+    },
+    {
+      "name": "No evidence for phantom crossing: thawing quintessence remains consistent with current data",
+      "event": "IMAC Seminar, S&T",
+      "date": "2026-04-20",
+      "location": "S&T Rolla",
+      "description": "Seminar"
+    },
+    {
+      "name": "Is w-parametrization a true measure of deviation from Lambda?",
+      "event": "RM Seminar, UWC",
+      "date": "2026-03-04",
+      "location": "Cape Town, South Africa",
+      "description": "Seminar"
+    },
+    {
+      "name": "Dark Energy after DESI",
+      "event": "2025 SARAO Postgraduate and Postdoctoral Research Conference",
+      "date": "2025-11-27",
+      "location": "South Africa",
+      "description": "Conference Talk"
+    },
+    {
+      "name": "Dark Energy after DESI",
+      "event": "IIT Mandi",
+      "date": "2025-10-31",
+      "location": "IIT Mandi, India",
+      "description": "Invited Talk"
+    },
     {
       "name": "Is Phantom Crossing Real?",
       "event": "University of the Western Cape",
       "date": "2025-08-13",
       "location": "Cape Town, South Africa",
-      "description": ""
+      "description": "Seminar"
     },
     {
       "name": "Model-Agnostic Assessment of Dark Energy after DESI DR1 BAO",
       "event": "COLOURS Workshop, Institut Pascal",
       "date": "2025-06-10",
       "location": "Paris, France",
-      "description": ""
+      "description": "Workshop Talk"
     },
     {
       "name": "Dark Energy after DESI",
       "event": "Missouri University of Science & Technology",
       "date": "2025-04-28",
-      "location": "Rolla, USA",
-      "description": ""
+      "location": "Rolla, MO, USA",
+      "description": "Colloquium"
     },
     {
-      "name": "Improved null tests of ΛCDM and FLRW in light of DESI DR2",
+      "name": "Physical vs phantom dark energy after DESI: thawing quintessence in a curved background",
       "event": "Missouri University of Science & Technology",
       "date": "2025-04-21",
-      "location": "Rolla, USA",
-      "description": ""
+      "location": "Rolla, MO, USA",
+      "description": "Seminar"
+    },
+    {
+      "name": "Improved null tests of LambdaCDM and FLRW in light of DESI DR2",
+      "event": "Missouri University of Science & Technology",
+      "date": "2025-04-21",
+      "location": "Rolla, MO, USA",
+      "description": "Seminar"
+    },
+    {
+      "name": "Model-agnostic assessment of Dark Energy after DESI DR1 BAO",
+      "event": "University of the Western Cape",
+      "date": "2025-02-19",
+      "location": "Cape Town, South Africa",
+      "description": "Seminar"
+    },
+    {
+      "name": "Model-agnostic assessment of dark energy after DESI DR1 BAO",
+      "event": "SARAO Conference",
+      "date": "2024-11-27",
+      "location": "East London, South Africa",
+      "description": "Poster"
+    },
+    {
+      "name": "Model-agnostic assessment of Dark Energy after DESI DR1 BAO",
+      "event": "UWC S&T Seminar (online)",
+      "date": "2024-08-23",
+      "location": "Online",
+      "description": "Online Seminar"
+    },
+    {
+      "name": "Unveiling Omega_m0 independently: a journey and consistency quest with first-order perturbation theory",
+      "event": "Cosmology Research Group, Observatório Nacional",
+      "date": "2024-01-15",
+      "location": "Rio de Janeiro, Brazil (Online)",
+      "description": "Online Seminar"
+    },
+    {
+      "name": "Model-independent reconstruction of the evolution of dark energy using Gaussian process regression",
+      "event": "10th International Conference on Gravitation and Cosmology (ICGC), IIT Guwahati",
+      "date": "2023-12-06",
+      "location": "Guwahati, Assam, India",
+      "description": "Conference Talk"
+    },
+    {
+      "name": "Dark energy in light of current observational data",
+      "event": "Cosmology@CCSP_1, SGT University",
+      "date": "2022-10-17",
+      "location": "Gurugram, Delhi-NCR, India",
+      "description": "Conference Talk"
+    },
+    {
+      "name": "21 cm power spectrum in interacting cubic Galileon model",
+      "event": "PDAT Laboratory, K. N. Toosi University of Technology",
+      "date": "2022-09-12",
+      "location": "Tehran, Iran (Online)",
+      "description": "Online Seminar"
+    },
+    {
+      "name": "Cosmic expansion parametrization: implication for cosmic curvature and Hubble tension",
+      "event": "Indian Institute of Technology Madras",
+      "date": "2021-06-26",
+      "location": "Chennai, India (Online)",
+      "description": "Online Seminar"
+    },
+    {
+      "name": "Understanding the Accelerating Universe: Model building and observational signatures",
+      "event": "IAGRG Meeting, IIT Gandhinagar",
+      "date": "2020-12-20",
+      "location": "Gandhinagar, India",
+      "description": "Thesis Competition Talk"
+    },
+    {
+      "name": "Model independent parametrization of the late time cosmic acceleration: constraints from recent observations",
+      "event": "Visva-Bharati University",
+      "date": "2020-01-13",
+      "location": "Santiniketan, India",
+      "description": "Seminar"
+    },
+    {
+      "name": "Model independent parametrization of the late time cosmic acceleration: constraints from recent observations",
+      "event": "Centre for Theoretical Physics, Jamia Millia Islamia",
+      "date": "2019-09-02",
+      "location": "New Delhi, India",
+      "description": "Seminar"
+    },
+    {
+      "name": "Model independent constraints on dark energy from the 21-cm intensity mapping surveys with SKA1",
+      "event": "International Centre for Theoretical Sciences (ICTS), TIFR",
+      "date": "2019-01-07",
+      "location": "Bengaluru, India",
+      "description": "Seminar"
+    },
+    {
+      "name": "Model independent constraints on dark energy parameters from the 21-cm intensity mapping surveys with SKA-I",
+      "event": "Kodaikanal Solar Observatory (KSO), Indian Institute of Astrophysics",
+      "date": "2018-12-18",
+      "location": "Kodaikanal, Tamil Nadu, India",
+      "description": "Seminar"
+    },
+    {
+      "name": "Signature of dark energy in galaxy power spectrum on the large cosmological scale and the weak lensing statistics",
+      "event": "Scuola Normale Superiore (SNS)",
+      "date": "2018-07-06",
+      "location": "Pisa, Italy",
+      "description": "Seminar"
+    },
+    {
+      "name": "Signature of dark energy in galaxy power spectrum on the large cosmological scale and the weak lensing statistics",
+      "event": "SISSA",
+      "date": "2018-07-03",
+      "location": "Trieste, Italy",
+      "description": "Seminar"
+    },
+    {
+      "name": "Signature of dark energy/modified gravity in galaxy power spectrum on the large cosmological scale",
+      "event": "The Abdus Salam International Centre for Theoretical Physics",
+      "date": "2018-07-03",
+      "location": "Trieste, Italy",
+      "description": "Poster"
+    },
+    {
+      "name": "Future constraints on dark energy using 21 cm observations with SKA1-MID",
+      "event": "ICTP",
+      "date": "2018-06-21",
+      "location": "Trieste, Italy",
+      "description": "Seminar"
+    },
+    {
+      "name": "Signature of dark energy in galaxy power spectrum on the large cosmological scale",
+      "event": "Tata Institute of Fundamental Research (TIFR)",
+      "date": "2018-04-03",
+      "location": "Mumbai, India",
+      "description": "Seminar"
+    },
+    {
+      "name": "Future constraints on dark energy using 21 cm observations with SKA1-MID",
+      "event": "Presi21cm Conference, Presidency University",
+      "date": "2017-12-13",
+      "location": "Kolkata, India",
+      "description": "Conference Talk"
+    },
+    {
+      "name": "Imprint of thawing scalar fields on large scale galaxy overdensity",
+      "event": "29th IAGRG Meeting, IIT Guwahati",
+      "date": "2017-05-20",
+      "location": "Guwahati, India",
+      "description": "Conference Talk"
+    },
+    {
+      "name": "Non-Gaussianity and its application to inflationary models",
+      "event": "Centre for Theoretical Physics, Jamia Millia Islamia",
+      "date": "2014-01-01",
+      "location": "New Delhi, India",
+      "description": "Seminar"
     }
   ],
   "teaching": [
     {
-      "course": "General Relativity",
+      "course": "General Relativity and Cosmology (SPHY0904)",
       "institution": "St. Xavier’s College, Department of Physics",
-      "date": "2021-01-01",
-      "role": "Postgraduate course",
-      "description": "Taught MSc Physics students tensor calculus, geodesics, Einstein’s field equations, and cosmology/black hole applications."
+      "date": "2021-07-01",
+      "role": "Postgraduate teaching invitation",
+      "description": "Invited to teach General Relativity and Cosmology (SPHY0904) for the M.Sc. Physics with Astrophysics specialization. The July–October syllabus covered tensor calculus, curved spacetime, Einstein’s equations, and applications to gravitation and cosmology."
     },
     {
       "course": "Quantum Field Theory (Teaching Assistant)",

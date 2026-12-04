@@ -9,6 +9,8 @@ redirect_from:
 
 {% include base_path %}
 
+[Download CV (PDF)]({{ base_path }}/files/cv.pdf){: .btn .btn--primary }
+
 Education
 ======
 * Ph.D. in Cosmology, Centre for Theoretical Physics, Jamia Millia Islamia, New Delhi, 2019  
@@ -21,7 +23,7 @@ Education
 
 * B.Sc. in Physics (Honours), University of Calcutta, 2010  
 
-Work experience
+Academic Appointments
 ======
 * 2024 – Present: Postdoctoral Researcher  
   * Department of Physics & Astronomy, University of the Western Cape, South Africa  
@@ -35,11 +37,16 @@ Work experience
   * Department of Theoretical Physics, Tata Institute of Fundamental Research (TIFR), Mumbai, India  
   * Mentor: Prof. Subhabrata Majumdar  
 
+Research Interests
+======
+I test models of dark energy and gravity using observations of cosmic expansion and large-scale structure. My work combines inference from DESI baryon acoustic oscillations and Type Ia supernovae with modelling and forecasts for galaxy clustering and 21 cm intensity mapping. I also work on weak lensing, inflation, and statistical methods for cosmology.
+
 Skills
 ======
-* Programming: Python (main), Fortran (basic), C (basic)  
-* Cosmological Tools: CAMB, CLASS, Cobaya, emcee, PyMultiNest, PyTorch, scikit-learn, GPy, Astropy, HMcode, Cosmic Emulator, CosmicPy, iCosmo  
-* Research Areas: Late-time cosmology, Dark Energy, Machine Learning in Cosmology, 21 cm Cosmology, Large-Scale Structure Formation, Weak Lensing, Inflation  
+* **Programming:** Python, Fortran (basic), C (basic)
+* **Cosmology:** CAMB, CLASS, Astropy, HMcode, Cosmic Emulator, CosmicPy, iCosmo
+* **Bayesian inference:** Cobaya, emcee, PyMultiNest
+* **Machine learning:** PyTorch, scikit-learn, GPy
 
 Publications
 ======
@@ -53,8 +60,11 @@ Talks
     {% include archive-single-talk-cv.html  %}
   {% endfor %}</ul>
   
-Teaching
+Teaching and Mentorship
 ======
+* Co-supervisor of a Ph.D. student in cosmology at UWC (2025–present).
+* Co-supervised a B.Sc. Honours project on using exploding stars to test dark energy at UWC (2026).
+
   <ul>{% for post in site.teaching reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
